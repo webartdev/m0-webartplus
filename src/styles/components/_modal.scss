@@ -1,6 +1,9 @@
+@use 'sass:color';
+@use '../base/settings' as settings;
+
 .modal{
-    background-color: $gray;
-    padding:$xl-size;
+    background-color: settings.$gray;
+    padding:settings.$xl-size;
     color: white;
     max-width: 40rem;
     text-align: center;
@@ -9,16 +12,15 @@
 }
 
 .modal__title{
-  margin:0 0 $s-size 0;
+  margin:0 0 settings.$s-size 0;
 }
 
 .modal__body{
     vertical-align: top;
-    margin:0 0 $s-size 0;
-    font-size: $m-size;
+    margin: settings.$s-size 0;
+    font-size: settings.$m-size;
     font-weight: 400;
     word-break: break-all;
-    min-width: 40rem;
 }
 
 .ReactModalPortal > div {

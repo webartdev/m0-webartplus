@@ -1,27 +1,27 @@
+@use 'sass:color';
+@use '../base/settings' as settings;
+
 .widget {
-    background-color: $light-blue;
-    margin-bottom: $xl-size;
+    background-color: settings.$light-blue;
+    margin-bottom: settings.$xl-size;
 }
 
 //widget element selector
 .widget_message {
-    color: $off-white;
+    color: settings.$off-white;
     margin: 0;
-    padding: $l-size;
+    padding: settings.$l-size;
     text-align: center;
-    border-bottom: 1px solid lighten($light-blue, 10%)
-
-
-
+    border-bottom: 1px solid color.adjust(settings.$light-blue, $lightness: 10%);
 }
 
 //widget Header
 .widget-header {
-    background-color: $off-blue;
-    color: $off-white;
+    background-color: settings.$off-blue;
+    color: settings.$off-white;
     display: flex;
     justify-content: space-between;
-    padding: $m-size;
+    padding: settings.$m-size;
 }
 
 .widget-header__title {

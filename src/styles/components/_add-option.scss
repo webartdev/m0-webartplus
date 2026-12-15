@@ -1,31 +1,33 @@
+@use 'sass:color';
+@use '../base/settings' as settings;
+
 .add-option-error {
-    color: $off-white;
+    color: settings.$off-white;
     font-style: italic;
-    padding: 0 $m-size;
-    margin: $m-size 0 0 0;
+    padding: 0 settings.$m-size;
+    margin: settings.$m-size 0 0 0;
 }
 
 .add-option-form {
- padding: $s-size;
+ padding: settings.$s-size;
  flex-direction: column;
  display: flex;
 }
 
 .add-option__input {
-    background: $gray;
+    background: settings.$gray;
     border: none;
-    border-bottom: .3rem solid darken($dark-blue, 10%);
+    border-bottom: .3rem solid color.adjust(settings.$dark-blue, $lightness: -10%);
     flex-grow: 1;
-   // margin-right:$s-size;
-    color: $off-blue;
-    margin: 0 0 $s-size 0;
+    color: settings.$off-blue;
+    margin: 0 0 settings.$s-size 0;
 }
 //media queries
-@media (min-width: $desktop-breakpoint) {
+@media (min-width: settings.$desktop-breakpoint) {
  .add-option-form {
     flex-direction: row;
  }
  .add-option__input {
-    margin: 0 $s-size 0 0;
+    margin: 0 settings.$s-size 0 0;
  }
 }

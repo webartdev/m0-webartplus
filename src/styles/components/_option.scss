@@ -1,15 +1,26 @@
+@use 'sass:color';
+@use '../base/settings' as settings;
+
 .option {
-    border-bottom: 1px solid lighten($light-blue, 10%);
-    display: flex;
-    justify-content: space-between;
-    padding: $m-size $m-size;
+  border-bottom: 1px solid color.adjust(
+    settings.$light-blue,
+    $lightness: 10%
+  );
+  padding: settings.$m-size 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .option__text {
-    color: white;
-    font-weight: 500;
-    font-size: 2rem;
-    margin:0;
-    word-break: break-all;
-    margin-right: $xl-size;
+  color: white;
+  font-weight: 500;
+  font-size: 2rem;
+  margin: settings.$m-size;
+  word-break: break-word;
+}
+
+.option .button {
+  margin: 0 settings.$m-size;
 }

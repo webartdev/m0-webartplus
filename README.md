@@ -1,74 +1,113 @@
-## Author: Elena Pearson
+# Author: Elena Pearson
 
 ## created: 03/01/19
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## updated 12/14/26
+Weekend Planner App
+
+A React application that helps you plan your weekend by adding options and randomly selecting what to do.
+
+This project uses React 19 and Vite for a modern, fast development experience.
+
+## Getting Started
+
+### Prerequisites
+Make sure you have the following installed:
+
+- Node.js (Node.js 22.12+ recommended)
+- npm
+Installation
+Clone the repository:
+
+bash
+`git clone https://github.com/webartdev/m0-webartplus.git`
+`cd m0-webartplus`
+
+## Install dependencies:
+
+bash
+`npm install`
 
 ## Available Scripts
-
 In the project directory, you can run:
 
-### `npm start`
+`npm run dev`
+Starts the Vite development server.
 
-Runs the app in the development mode.<br>
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Open `http://localhost:5173` to view the application in your browser.
 
-The page will reload if you make edits.<br>
-You will also see any lint errors in the console.
+The page automatically reloads when you make changes to your source files.
 
-### `npm test`
+`npm run build`
+Builds the application for production.
 
-Launches the test runner in the interactive watch mode.<br>
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The optimized production files are generated in the dist directory.
 
-### `npm run build`
+`npm run preview`
+Locally previews the production build.
 
-Builds the app for production to the `build` folder.<br>
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Run `npm run build` first, then execute:
 
-The build is minified and the filenames include the hashes.<br>
-Your app is ready to be deployed!
+bash
+`npm run preview`
+Vite will provide a local URL where you can preview the production application.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Project Structure
 
-### `npm run eject`
+text
+├── index.html
+├── package.json
+├── vite.config.js
+├── public/
+└── src/
+    ├── index.jsx
+    ├── App.jsx
+    └── components/
+        ├── IndecisionApp.jsx
+        ├── AddOption.jsx
+        ├── Action.jsx
+        ├── Header.jsx
+        ├── Options.jsx
+        ├── Option.jsx
+        └── OptionModal.jsx
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Technologies
+- React 19 – Component-based user interface.
+- Vite – Development server and production build tooling.
+- JavaScript (ES6+) – Application logic.
+- JSX – React component syntax.
+- Sass – Styling and CSS preprocessing.
+- React Hooks – Functional component state and lifecycle management.
+- Local Storage – Persists user options between browser sessions.
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Application Features
+Add options to your weekend planner.
+Prevent duplicate options.
+Remove individual options.
+Remove all options.
+Randomly select an option.
+Display the selected option in a modal.
+Persist options using browser local storage.
+Development Notes
+React components use the .jsx file extension.
+JavaScript utility files can use .js.
+The main HTML entry point is located in the project root.
+Static assets can be placed in the public directory.
 
-Instead, it will copy all the configuration files and the transitive dependencies (Webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Environment variables exposed to the client must use the VITE_ prefix.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Example:
 
-## Learn More
+env
+VITE_API_URL=https://example.com/api
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Production Deployment
+To prepare the application for deployment:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+bash
+`npm run build`
+Deploy the generated dist directory to your preferred static hosting provider.
 
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `npm run build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+For client-side routing, configure your hosting provider to serve index.html as a fallback for application routes.
 
 # m0-webartplus
